@@ -1,0 +1,38 @@
+{
+ "fileName": "Alex_Rivera_Resume",
+ "name": "Alex Rivera",
+ "location": "Chicago, Illinois | Open to Remote",
+ "contact": "555-010-0199 • alex@example.com • linkedin.com/in/example • example.com",
+ "headline": "CONTENT STRATEGY  |  SOCIAL MEDIA  |  COMMUNITY",
+ "summary": [
+  "Content and community lead with 10+ years making things people want to watch and share.",
+  "Comfortable on camera, fluent in analytics, and happiest building something from zero."
+ ],
+ "expertise": ["Content Strategy", "Organic Social", "Community", "Creator Programs", "Short-Form Video", "Live Shows", "Brand Voice", "Content Calendars", "Analytics", "Discord", "Hosting", "AI Workflows"],
+ "jobs": [
+  {
+   "title": "Head of Social & Community",
+   "org": "Northwind Outdoors",
+   "dates": "2022 – Present",
+   "bullets": [
+    "Created and hosted a weekly **live show** that grew to **5,000+ live viewers** in its first year.",
+    "Built a **creator program** from zero, recruiting and briefing **80+ partners** across 12 countries.",
+    "Ran a **Discord** community of **20,000+ members** with daily programming and clear moderation norms.",
+    "Rebuilt the content calendar and approval flow, cutting time from idea to post by half.",
+    "Wrote and edited short-form video scripts for Instagram, TikTok, and YouTube Shorts."
+   ]
+  },
+  {
+   "title": "Content Strategist",
+   "org": "Blue Harbor Media",
+   "dates": "2016 – 2022",
+   "bullets": [
+    "Grew an editorial site to **100,000+ monthly readers** through search-led content.",
+    "Set the style guide and edited work from a team of freelance writers."
+   ]
+  }
+ ],
+ "education": "B.S., Example State University",
+ "educationWithMajor": "B.S., Communications, Example State University",
+ "showMajor": false
+}
